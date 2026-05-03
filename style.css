@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+}
+h1{
+    background-color: #2b2a36;
+    height: 3rem;
+    line-height: 3rem;
+    padding: 2px;
+    border-radius: 5px;
+    color: #fff;
+}
+#choices{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    gap: 4rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+.choice{
+    height: 165px;
+    width: 165px;
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    text-align: center;
+}
+#score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+#score-board{
+    margin-top: 2rem;
+}
+#userScore{
+  font-size: 2.5rem;
+}
+#compScore{
+    font-size: 2.5rem;
+}
+#userr{
+    font-size: 2rem;
+}
+#compp{
+    font-size: 2rem;
+}
+#winner{
+    margin-top: 2rem;
+}
+#win{
+    font-size: 2rem;
+    background-color: #2b2a36;
+    display: inline;
+    padding: 6px;
+    color: #fff;
+    border-radius: 7px;
+}
+.choice:hover{
+    background-color: black;
+}
+.final{
+    margin-top: 3rem;
+    margin-bottom: 40rem;
+    display: grid;
+}
+#finalWinner{
+    margin-top: 14rem;
+    font-size: 2rem;
+    display: inline;
+    padding: 5px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+#reset{
+    margin-top: 2rem;
+}
+#resetBtn{
+    background-color: black;
+    border-radius: 8px;
+    color: white;
+    padding: 4px;
+}
+.hide{
+    display: none;
+}
+#newBtn{
+    background-color: black;
+    border-radius: 8px;
+    color: white;
+    padding: 4px;
+    width: 90px;
+    height: 2rem;
+    margin-top: 2rem;
+    margin-left: 40rem;
+}
